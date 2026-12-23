@@ -1,0 +1,36 @@
+.navbar { position: sticky; top: 0; z-index: 10; min-height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 13px max(24px, calc((100vw - 1200px) / 2 + 28px)); gap: 16px; background: #244b35; color: white; }
+.navbar button { border: 0; background: transparent; color: white; padding: 8px; }
+.navbar .nav-brand { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-family: Georgia, serif; font-size: 23px; white-space: nowrap; }
+.navbar nav { display: flex; align-items: center; gap: 15px; }
+.navbar nav button { border-radius: 5px; opacity: .86; }
+.navbar nav button:hover, .navbar nav button.active { opacity: 1; background: #ffffff20; }
+.cart-link { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.cart-icon { font-size: 19px; }
+.cart-count { min-width: 24px; height: 24px; display: inline-grid; place-items: center; padding: 0 5px; border-radius: 100px; background: #e3efda; color: #244b35; font-size: 13px; font-weight: bold; }
+.category-links { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 36px; }
+.category-links a { color: #244b35; text-decoration: none; border: 1px solid #c4d2c3; background: white; padding: 10px 13px; border-radius: 100px; font-size: 14px; }
+.category-links a:hover { background: #e5eee0; }
+.plant-category { margin-bottom: 48px; scroll-margin-top: 90px; }
+.category-heading { display: flex; flex-direction: column; gap: 5px; margin-bottom: 18px; }
+.category-heading h2 { font-size: 30px; }
+.category-heading p { color: var(--muted); }
+.plant-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.plant-card { border: 1px solid var(--line); background: white; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.plant-image { width: 100%; height: 237px; object-fit: contain; display: block; background: #f6ecdf; }
+.plant-card-body { display: flex; flex: 1; flex-direction: column; padding: 17px; gap: 12px; }
+.plant-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; }
+.plant-title h3 { font-size: 18px; }
+.plant-price { font-weight: 700; white-space: nowrap; }
+.plant-card-body p { color: var(--muted); font-size: 14px; }
+.add-to-cart-button { margin-top: auto; width: 100%; }
+@media(max-width: 840px) { .plant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media(max-width: 570px) {
+  .navbar { padding: 10px 14px; flex-wrap: wrap; }
+  .navbar .nav-brand { font-size: 20px; }
+  .navbar nav { gap: 5px; }
+  .navbar nav button { padding: 8px 6px; font-size: 14px; }
+  .plant-grid { gap: 12px; }
+  .plant-image { height: 170px; }
+  .plant-card-body { padding: 12px; }
+}
+@media(max-width: 380px) { .plant-grid { grid-template-columns: 1fr; } }
